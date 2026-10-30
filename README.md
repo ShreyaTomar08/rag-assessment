@@ -1,4 +1,4 @@
-# RAG Assessment — Semantic Search Pipeline
+ Semantic Search Pipeline
 
 ## What this does
 Compares two retrieval strategies for semantic search:
